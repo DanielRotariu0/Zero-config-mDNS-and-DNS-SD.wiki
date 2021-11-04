@@ -81,4 +81,34 @@ _sip._tcp.example.com.   86400 IN    SRV 20       0      5060 backupbox.example.
 
     -Va putea determina toate echipamentele din rețeaua locală care oferă un anumit serviciu 
 
+Limbaj folosit: Python 
+
+IDE: PyCharm
+
+Interfata: PyQt
+
+### Bibliografie
+https://www.ibm.com/docs/en/snips/4.6.0?topic=networking-what-is-zero-configuration
+
+http://www.zeroconf.org/
+
+https://en.wikipedia.org/wiki/Zero-configuration_networking#DNS-based_service_discovery
+
+https://web.archive.org/web/20160103040954/http://www.isoc.org/inet2000/cdproceedings/3c/3c_3.htm
+
+https://documentation.help/Microchip-TCP.IP-Stack/Zero_Configuration_(ZeroConf).html
+
+https://www.oreilly.com/library/view/zero-configuration-networking/0596101007/ch01.html
+
+https://ro.wikipedia.org/wiki/Sistem_de_nume_de_domeniu
+
+https://en.wikipedia.org/wiki/Multicast_DNS
+
+http://www.dns-sd.org/
+
+https://en.wikipedia.org/wiki/SRV_record
+
+
+
+
 
