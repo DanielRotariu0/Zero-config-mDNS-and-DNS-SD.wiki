@@ -37,5 +37,48 @@ Toate dispozitivele pot transmite ce serviciu pun la dispozitie. Spre exemplu, o
 ![](https://www.researchgate.net/profile/Khaled-Hassan-13/publication/304625682/figure/fig20/AS:378686671998989@1467297346784/Service-Discovery-at-DNS-SD.png)
 
 ### SRV Record
-O intrare de tip Service (SRV record)
-A Service record (SRV record) is a specification of data in the Domain Name System defining the location, i.e., the hostname and port number, of servers for specified services.
+
+O intrare de tip Service (SRV record) contine date specifice DNS care definesc locatia (spre exemplu: numele de gazda, numarul portului) serverului pentru un anumit serviciu specificat.
+
+O intrare de tip SRV are forma:
+
+_service._proto.name. ttl IN SRV priority weight port target.
+* service: numele serviciului dorit.
+* proto: protocolul de transport pentru serviciul dorit; de obicei este TCP sau UDP.
+* name: numele de domeniu unde aceasta intrare este valida.
+* ttl: camp standard DNS time to live.
+* IN: camp standard DNS class (este mereu IN).
+* SRV: tipul intrarii (este mereu SRV).
+* priority: prioritatea gazdei tinta, valoare mai mica inseamna prioritate mai ridicata.
+* weight: o valoare relativa pentru intrarile cu aceeasi prioritate, o valoare mai mare in acest camp reprezinta o sansa mai mare de a fi aleasa.
+* port: portul TCP sau UDP unde serviciul va fi gasit.
+* target: numele de gazda al dispozitivului ce pune la dispozitie acel serviciu.
+
+Exemple:
+
+_service._proto.name.  TTL   class SRV priority weight port target.
+
+_sip._tcp.example.com.   86400 IN    SRV 10       60     5060 bigbox.example.com.
+
+_sip._tcp.example.com.   86400 IN    SRV 10       20     5060 smallbox1.example.com.
+
+_sip._tcp.example.com.   86400 IN    SRV 10       20     5060 smallbox2.example.com.
+
+_sip._tcp.example.com.   86400 IN    SRV 20       0      5060 backupbox.example.com.
+
+## Proiectarea Aplicatiei
+* Mod responder
+
+    -Prin intermediul interfeței se va putea configura numele echipamentului (folosind domeniul .local)
+
+    -Prin intermediul interfeței vor putea fi adăugate/șterse diferite servicii oferite (intraride tip SRV)
+
+* Mod resolver
+
+    -Va putea determina adresa IP a unui echipament pe baza numelui din domeniul.local
+
+    -Va putea determina toate serviciile disponibile pe un echipament
+
+    -Va putea determina toate echipamentele din rețeaua locală care oferă un anumit serviciu 
+
+
