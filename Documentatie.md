@@ -92,7 +92,7 @@ https://www.ibm.com/docs/en/snips/4.6.0?topic=networking-what-is-zero-configurat
 
 http://www.zeroconf.org/
 
-https://en.wikipedia.org/wiki/Zero-configuration_networking#DNS-based_service_discovery
+https://en.wikipedia.org/wiki/Zero-configuration_networking
 
 https://web.archive.org/web/20160103040954/http://www.isoc.org/inet2000/cdproceedings/3c/3c_3.htm
 
