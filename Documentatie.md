@@ -66,7 +66,7 @@ _sip._tcp.example.com.   86400 IN    SRV 10       20     5060 smallbox2.example.
 
 _sip._tcp.example.com.   86400 IN    SRV 20       0      5060 backupbox.example.com.
 
-## Proiectarea Aplicatiei
+### Proiectarea Aplicatiei
 * Mod responder
 
     -Prin intermediul interfeței se va putea configura numele echipamentului (folosind domeniul .local)
