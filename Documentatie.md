@@ -71,11 +71,11 @@ _sip._tcp.example.com.   86400 IN    SRV 20       0      5060 backupbox.example.
 
     -Prin intermediul interfeței se va putea configura numele echipamentului (folosind domeniul .local)
 
-    -Prin intermediul interfeței vor putea fi adăugate/șterse diferite servicii oferite (intraride tip SRV)
+    -Prin intermediul interfeței vor putea fi adăugate/șterse diferite servicii oferite (intrari de tip SRV)
 
 * Mod resolver
 
-    -Va putea determina adresa IP a unui echipament pe baza numelui din domeniul.local
+    -Va putea determina adresa IP a unui echipament pe baza numelui din domeniul .local
 
     -Va putea determina toate serviciile disponibile pe un echipament
 
