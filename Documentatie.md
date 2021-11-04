@@ -87,6 +87,18 @@ IDE: PyCharm
 
 Interfata: PyQt
 
+### Implementari cunoscute
+
+* Bonjour
+
+    Aplicatie implementata de Apple ce realizeaza descoperire de servicii, asignare de adrese, rezolutie de nume.
+
+    Bonjour localizeaza dispozitive precum imprimante, calculatoare, si serviciile oferite de acestea intr-o retea locala folosind intrari de tip SRV specifice mDNS.
+
+* Avahi
+
+    Reprezinta o implementare folosita pe sistemele de operare Linux. Avahi este preinstalat pe majoritatea sistemelor Linux si foloseste mDNS si DNS-SD.
+
 ### Bibliografie
 https://www.ibm.com/docs/en/snips/4.6.0?topic=networking-what-is-zero-configuration
 
